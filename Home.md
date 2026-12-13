@@ -29,6 +29,6 @@
 
 ---
 
-Руководство описывает [ветку main](https://github.com/mxd3v-tech/ALENA). Режим «Только ГОСТ» и номера новых проверок из пяти символов появились в [версии 1.0.1](https://github.com/mxd3v-tech/ALENA/releases/tag/v1.0.1). Чтобы открыть журнал изменений, нажмите на номер версии внизу бокового меню.
+Руководство описывает [ветку main](https://github.com/mxd3v-tech/ALENA). Режим «Только ГОСТ» и номера новых проверок из пяти символов появились в [версии 1.0.1](https://github.com/mxd3v-tech/ALENA/releases/tag/v1.0.1). Проверка деловых документов по ГОСТ Р 7.0.97-2025 (beta) доступна с [версии 1.1.0](https://github.com/mxd3v-tech/ALENA/releases/tag/v1.1.0). Чтобы открыть журнал изменений, нажмите на номер версии внизу бокового меню.
 
 [Репозиторий](https://github.com/mxd3v-tech/ALENA) · [API reference in English](https://github.com/mxd3v-tech/ALENA/blob/main/API_REFERENCE.md) · [Выпуски](https://github.com/mxd3v-tech/ALENA/releases)
